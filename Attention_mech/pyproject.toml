@@ -1,0 +1,29 @@
+[project]
+name = "attention-mech"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "AnunayNalam123", email = "anunay.nalam@agilisium.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "altair>=6.4.0",
+    "datasets>=5.2.0",
+    "gputil>=1.4.0",
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.6.0",
+    "pandas>=3.1.2",
+    "setuptools>=84.2.1",
+    "spacy>=3.8.21",
+    "tensorflow>=2.22.1",
+    "torch>=2.16.0",
+]
+
+[project.scripts]
+attention-mech = "attention_mech:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"

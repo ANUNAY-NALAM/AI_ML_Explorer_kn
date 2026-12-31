@@ -1,0 +1,10 @@
+numpy
+matplotlib
+torch
+tensorflow
+altair
+datasets
+spacy
+GPUtil
+pandas
+setuptools

@@ -1,0 +1,25 @@
+[project]
+name = "custum-tokenizer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "AnunayNalam123", email = "anunay.nalam@agilisium.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "ipython>=9.19.1",
+    "regex>=2026.12.32",
+    "rich>=15.0.0",
+    "sentencepiece>=0.2.3",
+    "tiktoken>=0.14.0",
+    "tokenizers==0.21.4",
+]
+
+[project.scripts]
+custum-tokenizer = "custum_tokenizer:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
